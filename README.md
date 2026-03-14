@@ -1,13 +1,17 @@
-# Linux Lab
+# Linux Lab 🐧
 
-This repository contains my experiments exploring Linux internals.
+A collection of experiments exploring Linux internals and system behavior.
 
-Topics covered:
+## Topics
 
 - Linux boot process
 - Kernel compilation
 - Filesystem exploration
-- System services
-- Low level Linux tools
+- System services (systemd)
+- Low-level Linux tools
 
-Goal: Understand Linux from the inside out.
+## Goals
+
+- Understand how Linux works internally
+- Learn kernel architecture
+- Explore system-level debugging tools
